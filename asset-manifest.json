@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sample-deploy/static/css/main.ba1bbdcb.css",
+    "main.js": "/sample-deploy/static/js/main.d720804e.js",
+    "index.html": "/sample-deploy/index.html",
+    "main.ba1bbdcb.css.map": "/sample-deploy/static/css/main.ba1bbdcb.css.map",
+    "main.d720804e.js.map": "/sample-deploy/static/js/main.d720804e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ba1bbdcb.css",
+    "static/js/main.d720804e.js"
+  ]
+}
