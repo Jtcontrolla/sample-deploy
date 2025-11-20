@@ -1,0 +1,16 @@
+{
+    "blogs": [
+        {
+        "id": 1,
+        "title": "My new website",
+        "body": "lorem ipsum...",
+        "author": "mario"
+        },
+        {
+        "id": 2,
+        "title": "Welcome party!",
+        "body": "lorem ipsum...",
+        "author": "yoshi"
+        }
+    ]
+}
